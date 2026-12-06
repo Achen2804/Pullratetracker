@@ -1081,5 +1081,37 @@
             "Subrarities": [],
             "SpecificRarity": 0.0009250693802035153
         }
+    ],
+    "30th Celebration": [
+        {
+            "Rarity": "Double Rare",
+            "Chances": "21.02",
+            "Subrarities": [],
+            "SpecificRarity": 0.020833333333333332
+        },
+        {
+            "Rarity": "Illustration Rare",
+            "Chances": "19.72",
+            "Subrarities": [],
+            "SpecificRarity": 0.01098901098901099
+        },
+        {
+            "Rarity": "Classic Collection",
+            "Chances": "10.15",
+            "Subrarities": [],
+            "SpecificRarity": 0.003389830508474576
+        },
+        {
+            "Rarity": "Special Illustration Rare",
+            "Chances": "4.88",
+            "Subrarities": [],
+            "SpecificRarity": 0.004878048780487805
+        },
+        {
+            "Rarity": "Futuristic Rare",
+            "Chances": "0.83",
+            "Subrarities": [],
+            "SpecificRarity": 0.004166666666666667
+        }
     ]
 }
